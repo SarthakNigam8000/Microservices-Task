@@ -74,5 +74,9 @@ This document provides details on testing various services after running the `do
    <img width="1562" height="691" alt="Screenshot 2026-12-05 at 4 41 25 PM" src="https://github.com/user-attachments/assets/81d917d0-ae5e-43bf-a4d7-5f0f99d8dafe" />
 
 2. Once the services are running, use the above endpoints to verify the functionality.
+<img width="2176" height="631" alt="Screenshot 2026-12-05 at 4 41 46 PM" src="https://github.com/user-attachments/assets/65cc2a76-7789-4c76-ad7f-fc57c5b1e362" />
+
+<img width="2175" height="650" alt="Screenshot 2026-12-05 at 4 48 01 PM" src="https://github.com/user-attachments/assets/7af1cd41-96e1-4b8d-8a10-c01ec3b61a17" />
 
 Happy testing!
+
